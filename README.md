@@ -68,3 +68,7 @@ Pull requests are welcome.
 ## 📄 License
 
 MIT
+
+## Development roadmap
+
+See [Inbox Agent build plan](AGENTIC_BUILD_PLAN.md) for the proposed upgrade and its acceptance criteria.
